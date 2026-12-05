@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 4
+    "used": 5
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -60,9 +60,17 @@
       "first_seen": "2026-11-13",
       "price": 3950
     },
+    "1111-Sw-1st-Ave,-Unit-1822N,-Miami,-FL-33130": {
+      "first_seen": "2026-12-05",
+      "price": 3800
+    },
     "1111-Sw-1st-Ave,-Unit-2223N,-Miami,-FL-33130": {
       "first_seen": "2026-10-23",
       "price": 3750
+    },
+    "1111-Sw-1st-Ave,-Unit-2619N,-Miami,-FL-33130": {
+      "first_seen": "2026-12-05",
+      "price": 3595
     },
     "1131-Sw-7th-St,-Apt-3,-Miami,-FL-33130": {
       "first_seen": "2026-11-05",
@@ -384,6 +392,10 @@
       "first_seen": "2026-11-19",
       "price": 3950
     },
+    "90-Sw-3rd-St,-Apt-2902,-Miami,-FL-33130": {
+      "first_seen": "2026-12-05",
+      "price": 4000
+    },
     "900-Sw-8th-St,-Apt-504,-Miami,-FL-33130": {
       "first_seen": "2026-10-17",
       "price": 2750
@@ -468,6 +480,7 @@
     "1750-N-Bayshore-Dr,-Apt-1605,-Miami,-FL-33132": "2026-11-26",
     "1750-N-Bayshore-Dr,-Apt-2205,-Miami,-FL-33132": "2026-11-26",
     "1750-N-Bayshore-Dr,-Apt-2508,-Miami,-FL-33132": "2026-11-10",
+    "1750-N-Bayshore-Dr,-Apt-2611,-Miami,-FL-33132": "2026-12-05",
     "1750-N-Bayshore-Dr,-Apt-2808,-Miami,-FL-33132": "2026-11-16",
     "1750-N-Bayshore-Dr,-Apt-3212,-Miami,-FL-33132": "2026-11-21",
     "1750-N-Bayshore-Dr,-Apt-3306,-Miami,-FL-33132": "2026-11-24",
@@ -514,6 +527,7 @@
     "2475-Brickell-Ave,-Apt-1905,-Miami,-FL-33129": "2026-10-24",
     "2900-Ne-7th-Ave,-Unit-1408,-Miami,-FL-33137": "2026-11-17",
     "2900-Ne-7th-Ave,-Unit-3004,-Miami,-FL-33137": "2026-11-12",
+    "2900-Ne-7th-Ave,-Unit-3408,-Miami,-FL-33137": "2026-12-05",
     "2900-Ne-7th-Ave,-Unit-3608,-Miami,-FL-33137": "2026-11-16",
     "3131-Ne-7th-Ave,-Unit-1501,-Miami,-FL-33137": "2026-12-01",
     "3131-Ne-7th-Ave,-Unit-4103,-Miami,-FL-33137": "2026-11-10",
@@ -523,6 +537,7 @@
     "460-Ne-28th-St,-Apt-1107,-Miami,-FL-33137": "2026-11-20",
     "460-Ne-28th-St,-Apt-1207,-Miami,-FL-33137": "2026-11-07",
     "460-Ne-28th-St,-Apt-1902,-Miami,-FL-33137": "2026-11-14",
+    "460-Ne-28th-St,-Apt-3007,-Miami,-FL-33137": "2026-12-05",
     "480-Ne-31st-St,-Unit-2605,-Miami,-FL-33137": "2026-12-04",
     "480-Ne-31st-St,-Unit-3001,-Miami,-FL-33137": "2026-11-20",
     "480-Ne-31st-St,-Unit-3502,-Miami,-FL-33137": "2026-12-01",
@@ -579,6 +594,7 @@
     "700-Ne-26th-Ter,-Unit-1406,-Miami,-FL-33137": "2026-11-17",
     "700-Ne-26th-Ter,-Unit-1606,-Miami,-FL-33137": "2026-11-20",
     "700-Ne-26th-Ter,-Unit-2502,-Miami,-FL-33137": "2026-11-26",
+    "700-Ne-26th-Ter,-Unit-3801,-Miami,-FL-33137": "2026-12-05",
     "700-Ne-26th-Ter,-Unit-3901,-Miami,-FL-33137": "2026-11-16",
     "701-Brickell-Key-Blvd,-Apt-1701,-Miami,-FL-33131": "2026-10-31",
     "701-Brickell-Key-Blvd,-Apt-2404,-Miami,-FL-33131": "2026-10-16",
@@ -612,6 +628,7 @@
     "808-Brickell-Key-Dr,-Apt-1708,-Miami,-FL-33131": "2026-10-31",
     "808-Brickell-Key-Dr,-Apt-2102,-Miami,-FL-33131": "2026-10-16",
     "808-Brickell-Key-Dr,-Apt-2907,-Miami,-FL-33131": "2026-11-12",
+    "808-Brickell-Key-Dr,-Apt-3105,-Miami,-FL-33131": "2026-12-05",
     "848-Brickell-Key-Dr,-Apt-3904,-Miami,-FL-33131": "2026-12-02",
     "850-N-Miami-Ave,-Unit-W709,-Miami,-FL-33136": "2026-11-24",
     "851-Ne-1st-Ave,-Unit-1006,-Miami,-FL-33132": "2026-10-29",
@@ -631,6 +648,7 @@
     "851-Ne-1st-Ave,-Unit-3001,-Miami,-FL-33132": "2026-10-27",
     "851-Ne-1st-Ave,-Unit-3106,-Miami,-FL-33132": "2026-12-04",
     "851-Ne-1st-Ave,-Unit-3111,-Miami,-FL-33132": "2026-11-26",
+    "851-Ne-1st-Ave,-Unit-3412,-Miami,-FL-33132": "2026-12-05",
     "851-Ne-1st-Ave,-Unit-3508,-Miami,-FL-33132": "2026-11-09",
     "851-Ne-1st-Ave,-Unit-3702,-Miami,-FL-33132": "2026-11-04",
     "851-Ne-1st-Ave,-Unit-3811,-Miami,-FL-33132": "2026-11-14",
@@ -642,6 +660,7 @@
     "888-Brickell-Key-Dr,-Apt-1507,-Miami,-FL-33131": "2026-11-06",
     "888-Brickell-Key-Dr,-Apt-2412,-Miami,-FL-33131": "2026-11-12",
     "901-Brickell-Key-Blvd,-Apt-1703,-Miami,-FL-33131": "2026-12-02",
+    "901-Brickell-Key-Blvd,-Apt-2102,-Miami,-FL-33131": "2026-12-05",
     "901-Brickell-Key-Blvd,-Apt-2702,-Miami,-FL-33131": "2026-11-19",
     "901-Brickell-Key-Blvd,-Apt-501,-Miami,-FL-33131": "2026-10-23"
   }
