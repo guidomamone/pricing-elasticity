@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 9
+    "used": 10
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -179,6 +179,10 @@
     "1750-N-Bayshore-Dr,-Apt-4501,-Miami,-FL-33132": {
       "first_seen": "2026-11-20",
       "price": 4100
+    },
+    "185-Sw-7th-St,-Apt-2203,-Miami,-FL-33130": {
+      "first_seen": "2026-12-13",
+      "price": 4000
     },
     "185-Sw-7th-St,-Apt-2909,-Miami,-FL-33130": {
       "first_seen": "2026-11-09",
@@ -710,6 +714,7 @@
     "808-Brickell-Key-Dr,-Apt-2102,-Miami,-FL-33131": "2026-10-16",
     "808-Brickell-Key-Dr,-Apt-2503,-Miami,-FL-33131": "2026-12-11",
     "808-Brickell-Key-Dr,-Apt-2907,-Miami,-FL-33131": "2026-11-12",
+    "808-Brickell-Key-Dr,-Apt-3104,-Miami,-FL-33131": "2026-12-13",
     "808-Brickell-Key-Dr,-Apt-3105,-Miami,-FL-33131": "2026-12-05",
     "848-Brickell-Key-Dr,-Apt-3206,-Miami,-FL-33131": "2026-12-11",
     "848-Brickell-Key-Dr,-Apt-3904,-Miami,-FL-33131": "2026-12-02",
