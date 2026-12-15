@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 10
+    "used": 11
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -95,6 +95,10 @@
     "1140-Sw-3rd-St,-Apt-F,-Miami,-FL-33130": {
       "first_seen": "2026-11-12",
       "price": 2150
+    },
+    "1155-Brickell-Bay-Dr,-Apt-1201,-Miami,-FL-33131": {
+      "first_seen": "2026-12-15",
+      "price": 4000
     },
     "1155-Brickell-Bay-Dr,-Apt-2509,-Miami,-FL-33131": {
       "first_seen": "2026-10-30",
@@ -364,6 +368,10 @@
       "first_seen": "2026-10-17",
       "price": 3750
     },
+    "600-Ne-36th-St,-Apt-1202,-Miami,-FL-33137": {
+      "first_seen": "2026-12-15",
+      "price": 3600
+    },
     "600-Ne-36th-St,-Apt-804,-Miami,-FL-33137": {
       "first_seen": "2026-11-19",
       "price": 4100
@@ -440,6 +448,10 @@
       "first_seen": "2026-10-27",
       "price": 2100
     },
+    "850-Sw-5th-St,-Unit-850,-Miami,-FL-33130": {
+      "first_seen": "2026-12-15",
+      "price": 3200
+    },
     "850-Sw-5th-St,-Unit-852,-Miami,-FL-33130": {
       "first_seen": "2026-11-24",
       "price": 2900
@@ -459,6 +471,10 @@
     "90-Sw-3rd-St,-Apt-2902,-Miami,-FL-33130": {
       "first_seen": "2026-12-05",
       "price": 4000
+    },
+    "90-Sw-3rd-St,-Apt-4411,-Miami,-FL-33130": {
+      "first_seen": "2026-12-15",
+      "price": 3800
     },
     "900-Sw-8th-St,-Apt-504,-Miami,-FL-33130": {
       "first_seen": "2026-10-17",
@@ -531,6 +547,7 @@
     "1155-Brickell-Bay-Dr,-Apt-2504,-Miami,-FL-33131": "2026-12-08",
     "1155-Brickell-Bay-Dr,-Apt-2605,-Miami,-FL-33131": "2026-11-24",
     "1155-Brickell-Bay-Dr,-Apt-3101,-Miami,-FL-33131": "2026-11-03",
+    "1155-Brickell-Bay-Dr,-Apt-3206,-Miami,-FL-33131": "2026-12-15",
     "1155-Brickell-Bay-Dr,-Apt-3302,-Miami,-FL-33131": "2026-11-26",
     "1155-Brickell-Bay-Dr,-Apt-3404,-Miami,-FL-33131": "2026-11-14",
     "1155-Brickell-Bay-Dr,-Apt-3406,-Miami,-FL-33131": "2026-11-05",
@@ -538,9 +555,11 @@
     "1450-Brickell-Bay-Dr,-Apt-802,-Miami,-FL-33131": "2026-11-07",
     "1627-Brickell-Ave,-Apt-603,-Miami,-FL-33129": "2026-11-06",
     "1643-Brickell-Ave,-Apt-1503,-Miami,-FL-33129": "2026-11-26",
+    "1643-Brickell-Ave,-Apt-902,-Miami,-FL-33129": "2026-12-15",
     "1717-N-Bayshore-Dr,-Unit-A1249,-Miami,-FL-33132": "2026-12-04",
     "1717-N-Bayshore-Dr,-Unit-A1533,-Miami,-FL-33132": "2026-11-14",
     "1717-N-Bayshore-Dr,-Unit-A1552,-Miami,-FL-33132": "2026-12-08",
+    "1717-N-Bayshore-Dr,-Unit-A1733,-Miami,-FL-33132": "2026-12-15",
     "1717-N-Bayshore-Dr,-Unit-A2739,-Miami,-FL-33132": "2026-12-11",
     "1717-N-Bayshore-Dr,-Unit-B4139,-Miami,-FL-33132": "2026-12-11",
     "175-Se-25th-Rd,-Apt-1402,-Miami,-FL-33129": "2026-12-01",
@@ -605,6 +624,7 @@
     "2900-Ne-7th-Ave,-Unit-3408,-Miami,-FL-33137": "2026-12-05",
     "2900-Ne-7th-Ave,-Unit-3608,-Miami,-FL-33137": "2026-11-16",
     "2900-Ne-7th-Ave,-Unit-4007,-Miami,-FL-33137": "2026-12-12",
+    "2900-Ne-7th-Ave,-Unit-4009,-Miami,-FL-33137": "2026-12-15",
     "3131-Ne-7th-Ave,-Unit-1501,-Miami,-FL-33137": "2026-12-01",
     "3131-Ne-7th-Ave,-Unit-4103,-Miami,-FL-33137": "2026-11-10",
     "3301-Ne-5th-Ave,-Apt-109,-Miami,-FL-33137": "2026-11-13",
@@ -623,6 +643,7 @@
     "480-Ne-31st-St,-Unit-906,-Miami,-FL-33137": "2026-11-13",
     "501-Ne-31st-St,-Unit-1209,-Miami,-FL-33137": "2026-11-07",
     "501-Ne-31st-St,-Unit-1509,-Miami,-FL-33137": "2026-11-07",
+    "501-Ne-31st-St,-Unit-1903,-Miami,-FL-33137": "2026-12-15",
     "501-Ne-31st-St,-Unit-2010,-Miami,-FL-33137": "2026-12-01",
     "501-Ne-31st-St,-Unit-204,-Miami,-FL-33137": "2026-12-08",
     "501-Ne-31st-St,-Unit-205,-Miami,-FL-33137": "2026-11-20",
@@ -633,6 +654,7 @@
     "501-Ne-31st-St,-Unit-2804,-Miami,-FL-33137": "2026-11-24",
     "501-Ne-31st-St,-Unit-3108,-Miami,-FL-33137": "2026-11-07",
     "501-Ne-31st-St,-Unit-3504,-Miami,-FL-33137": "2026-11-26",
+    "501-Ne-31st-St,-Unit-3608,-Miami,-FL-33137": "2026-12-15",
     "501-Ne-31st-St,-Unit-404,-Miami,-FL-33137": "2026-11-19",
     "501-Ne-31st-St,-Unit-604,-Miami,-FL-33137": "2026-11-14",
     "501-Ne-31st-St,-Unit-907,-Miami,-FL-33137": "2026-11-09",
@@ -670,6 +692,7 @@
     "68-Se-6th-St,-Apt-1804,-Miami,-FL-33131": "2026-12-02",
     "68-Se-6th-St,-Apt-1906,-Miami,-FL-33131": "2026-10-22",
     "68-Se-6th-St,-Apt-2211,-Miami,-FL-33131": "2026-11-05",
+    "68-Se-6th-St,-Apt-3006,-Miami,-FL-33131": "2026-12-15",
     "68-Se-6th-St,-Apt-3508,-Miami,-FL-33131": "2026-10-23",
     "68-Se-6th-St,-Apt-3806,-Miami,-FL-33131": "2026-11-06",
     "68-Se-6th-St,-Apt-3911,-Miami,-FL-33131": "2026-11-26",
@@ -679,6 +702,7 @@
     "700-Ne-26th-Ter,-Unit-2502,-Miami,-FL-33137": "2026-11-26",
     "700-Ne-26th-Ter,-Unit-3801,-Miami,-FL-33137": "2026-12-05",
     "700-Ne-26th-Ter,-Unit-3901,-Miami,-FL-33137": "2026-11-16",
+    "701-Brickell-Key-Blvd,-Apt-1003,-Miami,-FL-33131": "2026-12-15",
     "701-Brickell-Key-Blvd,-Apt-1701,-Miami,-FL-33131": "2026-10-31",
     "701-Brickell-Key-Blvd,-Apt-2404,-Miami,-FL-33131": "2026-10-16",
     "701-Brickell-Key-Blvd,-Apt-2412,-Miami,-FL-33131": "2026-11-17",
@@ -689,6 +713,7 @@
     "770-Claughton-Island-Dr,-Apt-703,-Miami,-FL-33131": "2026-12-12",
     "770-Claughton-Island-Dr,-Apt-805,-Miami,-FL-33131": "2026-10-29",
     "770-Claughton-Island-Dr,-Ph-14,-Miami,-FL-33131": "2026-11-26",
+    "770-Claughton-Island-Dr,-Ph-26,-Miami,-FL-33131": "2026-12-15",
     "800-N-Miami-Ave,-Unit-E1401,-Miami,-FL-33136": "2026-11-26",
     "800-N-Miami-Ave,-Unit-E1507,-Miami,-FL-33136": "2026-10-21",
     "800-N-Miami-Ave,-Unit-E1510,-Miami,-FL-33136": "2026-11-26",
@@ -703,6 +728,7 @@
     "801-S-Miami-Ave,-Unit-1603,-Miami,-FL-33130": "2026-11-13",
     "801-S-Miami-Ave,-Unit-2409,-Miami,-FL-33130": "2026-10-29",
     "801-S-Miami-Ave,-Unit-2502,-Miami,-FL-33130": "2026-12-01",
+    "801-S-Miami-Ave,-Unit-2608,-Miami,-FL-33130": "2026-12-15",
     "801-S-Miami-Ave,-Unit-3010,-Miami,-FL-33130": "2026-11-13",
     "801-S-Miami-Ave,-Unit-3107,-Miami,-FL-33130": "2026-10-16",
     "801-S-Miami-Ave,-Unit-3604,-Miami,-FL-33130": "2026-12-11",
