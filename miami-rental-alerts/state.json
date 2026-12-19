@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 14
+    "used": 15
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -184,6 +184,10 @@
       "first_seen": "2026-12-04",
       "price": 3200
     },
+    "1750-N-Bayshore-Dr,-Apt-3001,-Miami,-FL-33132": {
+      "first_seen": "2026-12-19",
+      "price": 4200
+    },
     "1750-N-Bayshore-Dr,-Apt-3514,-Miami,-FL-33132": {
       "first_seen": "2026-12-01",
       "price": 3700
@@ -343,6 +347,10 @@
     "450-Sw-5th-St,-Miami,-FL-33130": {
       "first_seen": "2026-12-16",
       "price": 2255
+    },
+    "500-Brickell-Ave,-Apt-1510,-Miami,-FL-33131": {
+      "first_seen": "2026-12-19",
+      "price": 4150
     },
     "500-Brickell-Ave,-Apt-2407,-Miami,-FL-33131": {
       "first_seen": "2026-10-27",
@@ -629,6 +637,7 @@
     "1750-N-Bayshore-Dr,-Apt-4809,-Miami,-FL-33132": "2026-12-04",
     "1750-N-Bayshore-Dr,-Apt-4811,-Miami,-FL-33132": "2026-12-04",
     "1750-N-Bayshore-Dr,-Apt-5307,-Miami,-FL-33132": "2026-12-01",
+    "1750-N-Bayshore-Dr,-Apt-5401,-Miami,-FL-33132": "2026-12-19",
     "1750-N-Bayshore-Dr,-Apt-5402,-Miami,-FL-33132": "2026-11-21",
     "1865-Brickell-Ave,-Apt-A405,-Miami,-FL-33129": "2026-11-12",
     "1865-Brickell-Ave,-Apt-A603,-Miami,-FL-33129": "2026-10-27",
@@ -652,6 +661,7 @@
     "2101-Brickell-Ave,-Apt-1911,-Miami,-FL-33129": "2026-10-20",
     "2101-Brickell-Ave,-Apt-2109,-Miami,-FL-33129": "2026-10-25",
     "2101-Brickell-Ave,-Apt-2110,-Miami,-FL-33129": "2026-10-21",
+    "2101-Brickell-Ave,-Apt-2711,-Miami,-FL-33129": "2026-12-19",
     "2101-Brickell-Ave,-Apt-2903,-Miami,-FL-33129": "2026-11-04",
     "2101-Brickell-Ave,-Apt-310,-Miami,-FL-33129": "2026-12-16",
     "2101-Brickell-Ave,-Apt-601,-Miami,-FL-33129": "2026-10-30",
@@ -814,6 +824,7 @@
     "851-Ne-1st-Ave,-Unit-1107,-Miami,-FL-33132": "2026-11-20",
     "851-Ne-1st-Ave,-Unit-1506,-Miami,-FL-33132": "2026-11-26",
     "851-Ne-1st-Ave,-Unit-1701,-Miami,-FL-33132": "2026-11-21",
+    "851-Ne-1st-Ave,-Unit-1708,-Miami,-FL-33132": "2026-12-19",
     "851-Ne-1st-Ave,-Unit-1801,-Miami,-FL-33132": "2026-10-31",
     "851-Ne-1st-Ave,-Unit-1811,-Miami,-FL-33132": "2026-10-21",
     "851-Ne-1st-Ave,-Unit-1812,-Miami,-FL-33132": "2026-11-20",
