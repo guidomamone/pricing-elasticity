@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 15
+    "used": 16
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -460,6 +460,10 @@
       "first_seen": "2026-10-29",
       "price": 3950
     },
+    "79-Sw-12th-St,-Unit-2203S,-Miami,-FL-33130": {
+      "first_seen": "2026-12-21",
+      "price": 3600
+    },
     "79-Sw-12th-St,-Unit-2707S,-Miami,-FL-33130": {
       "first_seen": "2026-12-11",
       "price": 3600
@@ -527,6 +531,10 @@
     "901-Sw-10th-Ave,-Unit-2,-Miami,-FL-33130": {
       "first_seen": "2026-11-21",
       "price": 2150
+    },
+    "92-Sw-3rd-St,-Apt-2004,-Miami,-FL-33130": {
+      "first_seen": "2026-12-21",
+      "price": 4200
     },
     "92-Sw-3rd-St,-Apt-2710,-Miami,-FL-33130": {
       "first_seen": "2026-11-07",
@@ -725,6 +733,7 @@
     "501-Ne-31st-St,-Unit-907,-Miami,-FL-33137": "2026-11-09",
     "520-Brickell-Key-Dr,-Apt-A1115,-Miami,-FL-33131": "2026-12-01",
     "520-Brickell-Key-Dr,-Apt-A1421,-Miami,-FL-33131": "2026-11-06",
+    "520-Brickell-Key-Dr,-Apt-A2012,-Miami,-FL-33131": "2026-12-21",
     "520-Brickell-Key-Dr,-Apt-A411,-Miami,-FL-33131": "2026-11-12",
     "520-Brickell-Key-Dr,-Apt-A607,-Miami,-FL-33131": "2026-11-12",
     "520-Brickell-Key-Dr,-Apt-A611,-Miami,-FL-33131": "2026-11-12",
@@ -788,6 +797,7 @@
     "800-N-Miami-Ave,-Unit-E605,-Miami,-FL-33136": "2026-10-21",
     "800-N-Miami-Ave,-Unit-E902,-Miami,-FL-33136": "2026-10-25",
     "801-Brickell-Key-Blvd,-Apt-1808,-Miami,-FL-33131": "2026-10-22",
+    "801-Brickell-Key-Blvd,-Apt-2002,-Miami,-FL-33131": "2026-12-21",
     "801-Brickell-Key-Blvd,-Apt-808,-Miami,-FL-33131": "2026-10-21",
     "801-S-Brickell-Key-Blvd,-Unit-1909,-Miami,-FL-33131": "2026-12-02",
     "801-S-Miami-Ave,-Miami,-FL-33130": "2026-11-13",
@@ -810,6 +820,7 @@
     "808-Brickell-Key-Dr,-Apt-1006,-Miami,-FL-33131": "2026-10-16",
     "808-Brickell-Key-Dr,-Apt-1708,-Miami,-FL-33131": "2026-10-31",
     "808-Brickell-Key-Dr,-Apt-2102,-Miami,-FL-33131": "2026-10-16",
+    "808-Brickell-Key-Dr,-Apt-2105,-Miami,-FL-33131": "2026-12-21",
     "808-Brickell-Key-Dr,-Apt-2503,-Miami,-FL-33131": "2026-12-11",
     "808-Brickell-Key-Dr,-Apt-2907,-Miami,-FL-33131": "2026-11-12",
     "808-Brickell-Key-Dr,-Apt-3104,-Miami,-FL-33131": "2026-12-13",
@@ -847,6 +858,7 @@
     "851-Ne-1st-Ave,-Unit-4108,-Miami,-FL-33132": "2026-12-08",
     "851-Ne-1st-Ave,-Unit-4208,-Miami,-FL-33132": "2026-11-03",
     "851-Ne-1st-Ave,-Unit-4306,-Miami,-FL-33132": "2026-10-17",
+    "851-Ne-1st-Ave,-Unit-4604,-Miami,-FL-33132": "2026-12-21",
     "851-Ne-1st-Ave,-Unit-4610,-Miami,-FL-33132": "2026-11-19",
     "851-Ne-1st-Ave,-Unit-4806,-Miami,-FL-33132": "2026-11-24",
     "851-Ne-1st-Ave,-Unit-905,-Miami,-FL-33132": "2026-12-11",
