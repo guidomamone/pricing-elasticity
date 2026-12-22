@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 16
+    "used": 17
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -39,6 +39,10 @@
     "1050-Brickell-Ave,-Apt-2414,-Miami,-FL-33131": {
       "first_seen": "2026-10-27",
       "price": 3950
+    },
+    "1050-Brickell-Ave,-Apt-3120,-Miami,-FL-33131": {
+      "first_seen": "2026-12-22",
+      "price": 4000
     },
     "1060-Brickell-Ave,-Apt-2011,-Miami,-FL-33131": {
       "first_seen": "2026-11-20",
@@ -404,6 +408,14 @@
       "first_seen": "2026-11-19",
       "price": 4100
     },
+    "635-Sw-7th-Ct,-Apt-10,-Miami,-FL-33130": {
+      "first_seen": "2026-12-22",
+      "price": 2000
+    },
+    "635-Sw-7th-Ct,-Apt-4,-Miami,-FL-33130": {
+      "first_seen": "2026-12-22",
+      "price": 2400
+    },
     "637-Sw-10th-Ave,-Apt-3,-Miami,-FL-33130": {
       "first_seen": "2026-11-14",
       "price": 2000
@@ -705,6 +717,7 @@
     "460-Ne-28th-St,-Apt-1207,-Miami,-FL-33137": "2026-11-07",
     "460-Ne-28th-St,-Apt-1902,-Miami,-FL-33137": "2026-11-14",
     "460-Ne-28th-St,-Apt-3007,-Miami,-FL-33137": "2026-12-05",
+    "460-Ne-28th-St,-Apt-806,-Miami,-FL-33137": "2026-12-22",
     "480-Ne-31st-St,-Unit-2605,-Miami,-FL-33137": "2026-12-04",
     "480-Ne-31st-St,-Unit-3001,-Miami,-FL-33137": "2026-11-20",
     "480-Ne-31st-St,-Unit-3207,-Miami,-FL-33137": "2026-12-17",
@@ -719,6 +732,7 @@
     "501-Ne-31st-St,-Unit-2010,-Miami,-FL-33137": "2026-12-01",
     "501-Ne-31st-St,-Unit-204,-Miami,-FL-33137": "2026-12-08",
     "501-Ne-31st-St,-Unit-205,-Miami,-FL-33137": "2026-11-20",
+    "501-Ne-31st-St,-Unit-2110,-Miami,-FL-33137": "2026-12-22",
     "501-Ne-31st-St,-Unit-2202,-Miami,-FL-33137": "2026-12-11",
     "501-Ne-31st-St,-Unit-2406,-Miami,-FL-33137": "2026-12-12",
     "501-Ne-31st-St,-Unit-2507,-Miami,-FL-33137": "2026-11-10",
@@ -742,6 +756,7 @@
     "540-Brickell-Key-Dr,-Apt-1005,-Miami,-FL-33131": "2026-10-27",
     "540-Brickell-Key-Dr,-Apt-1103,-Miami,-FL-33131": "2026-11-27",
     "540-Brickell-Key-Dr,-Apt-1205,-Miami,-FL-33131": "2026-11-24",
+    "540-Brickell-Key-Dr,-Apt-1214,-Miami,-FL-33131": "2026-12-22",
     "540-Brickell-Key-Dr,-Apt-1426,-Miami,-FL-33131": "2026-10-28",
     "540-Brickell-Key-Dr,-Apt-1807,-Miami,-FL-33131": "2026-11-06",
     "540-Brickell-Key-Dr,-Apt-507,-Miami,-FL-33131": "2026-11-06",
