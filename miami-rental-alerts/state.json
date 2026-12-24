@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 17
+    "used": 18
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -182,6 +182,10 @@
     },
     "1712-Sw-2nd-Ave,-Phs-4-&-804,-Miami,-FL-33129": {
       "first_seen": "2026-12-17",
+      "price": 3500
+    },
+    "1712-Sw-2nd-Ave,-Unit-804,-Miami,-FL-33129": {
+      "first_seen": "2026-12-24",
       "price": 3500
     },
     "1750-N-Bayshore-Dr,-Apt-1814,-Miami,-FL-33132": {
@@ -738,6 +742,7 @@
     "501-Ne-31st-St,-Unit-2507,-Miami,-FL-33137": "2026-11-10",
     "501-Ne-31st-St,-Unit-2604,-Miami,-FL-33137": "2026-12-12",
     "501-Ne-31st-St,-Unit-2804,-Miami,-FL-33137": "2026-11-24",
+    "501-Ne-31st-St,-Unit-2904,-Miami,-FL-33137": "2026-12-24",
     "501-Ne-31st-St,-Unit-3108,-Miami,-FL-33137": "2026-11-07",
     "501-Ne-31st-St,-Unit-3504,-Miami,-FL-33137": "2026-11-26",
     "501-Ne-31st-St,-Unit-3608,-Miami,-FL-33137": "2026-12-15",
@@ -770,6 +775,7 @@
     "600-Ne-36th-St,-Apt-1516,-Miami,-FL-33137": "2026-12-04",
     "600-Ne-36th-St,-Apt-508,-Miami,-FL-33137": "2026-11-24",
     "600-Ne-36th-St,-Apt-701,-Miami,-FL-33137": "2026-11-17",
+    "650-Ne-32nd-St,-Unit-2207,-Miami,-FL-33137": "2026-12-24",
     "650-Ne-32nd-St,-Unit-2305,-Miami,-FL-33137": "2026-11-19",
     "650-Ne-32nd-St,-Unit-3004,-Miami,-FL-33137": "2026-11-17",
     "650-Ne-32nd-St,-Unit-3106,-Miami,-FL-33137": "2026-11-07",
@@ -790,6 +796,7 @@
     "700-Ne-26th-Ter,-Unit-1406,-Miami,-FL-33137": "2026-11-17",
     "700-Ne-26th-Ter,-Unit-1606,-Miami,-FL-33137": "2026-11-20",
     "700-Ne-26th-Ter,-Unit-2502,-Miami,-FL-33137": "2026-11-26",
+    "700-Ne-26th-Ter,-Unit-2606,-Miami,-FL-33137": "2026-12-24",
     "700-Ne-26th-Ter,-Unit-3801,-Miami,-FL-33137": "2026-12-05",
     "700-Ne-26th-Ter,-Unit-3901,-Miami,-FL-33137": "2026-11-16",
     "701-Brickell-Key-Blvd,-Apt-1003,-Miami,-FL-33131": "2026-12-15",
@@ -824,6 +831,7 @@
     "801-S-Miami-Ave,-Unit-2608,-Miami,-FL-33130": "2026-12-15",
     "801-S-Miami-Ave,-Unit-3010,-Miami,-FL-33130": "2026-11-13",
     "801-S-Miami-Ave,-Unit-3107,-Miami,-FL-33130": "2026-10-16",
+    "801-S-Miami-Ave,-Unit-3508,-Miami,-FL-33130": "2026-12-24",
     "801-S-Miami-Ave,-Unit-3604,-Miami,-FL-33130": "2026-12-11",
     "801-S-Miami-Ave,-Unit-4010,-Miami,-FL-33130": "2026-12-16",
     "801-S-Miami-Ave,-Unit-4408,-Miami,-FL-33130": "2026-12-16",
@@ -848,6 +856,7 @@
     "851-Ne-1st-Ave,-Unit-1006,-Miami,-FL-33132": "2026-10-29",
     "851-Ne-1st-Ave,-Unit-1010,-Miami,-FL-33132": "2026-12-12",
     "851-Ne-1st-Ave,-Unit-1107,-Miami,-FL-33132": "2026-11-20",
+    "851-Ne-1st-Ave,-Unit-1108,-Miami,-FL-33132": "2026-12-24",
     "851-Ne-1st-Ave,-Unit-1506,-Miami,-FL-33132": "2026-11-26",
     "851-Ne-1st-Ave,-Unit-1701,-Miami,-FL-33132": "2026-11-21",
     "851-Ne-1st-Ave,-Unit-1708,-Miami,-FL-33132": "2026-12-19",
