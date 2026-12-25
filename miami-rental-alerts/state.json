@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 18
+    "used": 19
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -143,6 +143,10 @@
     "1250-S-Miami-Ave,-Apt-3503,-Miami,-FL-33130": {
       "first_seen": "2026-10-22",
       "price": 3500
+    },
+    "1250-S-Miami-Ave,-Apt-901,-Miami,-FL-33130": {
+      "first_seen": "2026-12-25",
+      "price": 3900
     },
     "1250-S-Miami-Ave,-Apt-903,-Miami,-FL-33130": {
       "first_seen": "2026-10-22",
@@ -771,6 +775,7 @@
     "540-Brickell-Key-Dr,-Miami,-FL-33131": "2026-10-16",
     "555-Ne-15th-St,-Apt-30H,-Miami,-FL-33132": "2026-11-21",
     "555-Ne-15th-St,-Apt-31K,-Miami,-FL-33132": "2026-12-18",
+    "555-Ne-15th-St,-Apt-408,-Miami,-FL-33132": "2026-12-25",
     "555-Ne-15th-St,-Ph-J,-Miami,-FL-33132": "2026-12-11",
     "600-Ne-36th-St,-Apt-1516,-Miami,-FL-33137": "2026-12-04",
     "600-Ne-36th-St,-Apt-508,-Miami,-FL-33137": "2026-11-24",
@@ -872,6 +877,7 @@
     "851-Ne-1st-Ave,-Unit-2610,-Miami,-FL-33132": "2026-12-11",
     "851-Ne-1st-Ave,-Unit-2702,-Miami,-FL-33132": "2026-12-04",
     "851-Ne-1st-Ave,-Unit-3001,-Miami,-FL-33132": "2026-10-27",
+    "851-Ne-1st-Ave,-Unit-305,-Miami,-FL-33132": "2026-12-25",
     "851-Ne-1st-Ave,-Unit-3106,-Miami,-FL-33132": "2026-12-04",
     "851-Ne-1st-Ave,-Unit-3111,-Miami,-FL-33132": "2026-11-26",
     "851-Ne-1st-Ave,-Unit-3412,-Miami,-FL-33132": "2026-12-05",
