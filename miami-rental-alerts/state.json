@@ -1,7 +1,7 @@
 {
   "quota": {
     "month": "2026-12",
-    "used": 20
+    "used": 21
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -239,6 +239,10 @@
     "2400-Sw-3rd-Ave,-Apt-601,-Miami,-FL-33129": {
       "first_seen": "2026-12-11",
       "price": 3500
+    },
+    "2475-Brickell-Ave,-Apt-2006,-Miami,-FL-33129": {
+      "first_seen": "2026-12-28",
+      "price": 4200
     },
     "300-S-Biscayne-Blvd,-Unit-T1806,-Miami,-FL-33131": {
       "first_seen": "2026-10-21",
@@ -652,6 +656,7 @@
     "175-Se-25th-Rd,-Apt-904,-Miami,-FL-33129": "2026-10-30",
     "1750-N-Bayshore-Dr,-Apt-1410,-Miami,-FL-33132": "2026-12-16",
     "1750-N-Bayshore-Dr,-Apt-1605,-Miami,-FL-33132": "2026-11-26",
+    "1750-N-Bayshore-Dr,-Apt-2008,-Miami,-FL-33132": "2026-12-28",
     "1750-N-Bayshore-Dr,-Apt-2205,-Miami,-FL-33132": "2026-11-26",
     "1750-N-Bayshore-Dr,-Apt-2508,-Miami,-FL-33132": "2026-11-10",
     "1750-N-Bayshore-Dr,-Apt-2605,-Miami,-FL-33132": "2026-12-12",
@@ -773,6 +778,7 @@
     "540-Brickell-Key-Dr,-Apt-800,-Miami,-FL-33131": "2026-11-16",
     "540-Brickell-Key-Dr,-Apt-916,-Miami,-FL-33131": "2026-10-16",
     "540-Brickell-Key-Dr,-Miami,-FL-33131": "2026-10-16",
+    "555-Ne-15th-St,-Apt-30D,-Miami,-FL-33132": "2026-12-28",
     "555-Ne-15th-St,-Apt-30H,-Miami,-FL-33132": "2026-11-21",
     "555-Ne-15th-St,-Apt-31K,-Miami,-FL-33132": "2026-12-18",
     "555-Ne-15th-St,-Apt-408,-Miami,-FL-33132": "2026-12-25",
@@ -869,6 +875,7 @@
     "851-Ne-1st-Ave,-Unit-1811,-Miami,-FL-33132": "2026-10-21",
     "851-Ne-1st-Ave,-Unit-1812,-Miami,-FL-33132": "2026-11-20",
     "851-Ne-1st-Ave,-Unit-205,-Miami,-FL-33132": "2026-10-20",
+    "851-Ne-1st-Ave,-Unit-2111,-Miami,-FL-33132": "2026-12-28",
     "851-Ne-1st-Ave,-Unit-2309,-Miami,-FL-33132": "2026-10-16",
     "851-Ne-1st-Ave,-Unit-2406,-Miami,-FL-33132": "2026-11-17",
     "851-Ne-1st-Ave,-Unit-2409,-Miami,-FL-33132": "2026-11-13",
