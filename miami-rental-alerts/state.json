@@ -1,7 +1,7 @@
 {
   "quota": {
-    "month": "2026-12",
-    "used": 23
+    "month": "2027-01",
+    "used": 1
   },
   "seen": {
     "10-Sw-South-River-Dr,-Miami,-FL-33130": {
@@ -729,6 +729,7 @@
     "2451-Brickell-Ave,-Apt-9U,-Miami,-FL-33129": "2026-12-04",
     "2475-Brickell-Ave,-Apt-1905,-Miami,-FL-33129": "2026-10-24",
     "2900-Ne-7th-Ave,-Unit-1408,-Miami,-FL-33137": "2026-11-17",
+    "2900-Ne-7th-Ave,-Unit-1804,-Miami,-FL-33137": "2027-01-01",
     "2900-Ne-7th-Ave,-Unit-3004,-Miami,-FL-33137": "2026-11-12",
     "2900-Ne-7th-Ave,-Unit-3408,-Miami,-FL-33137": "2026-12-05",
     "2900-Ne-7th-Ave,-Unit-3608,-Miami,-FL-33137": "2026-11-16",
